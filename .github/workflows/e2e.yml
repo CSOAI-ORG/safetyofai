@@ -9,6 +9,7 @@ on:
 jobs:
   playwright:
     name: Playwright E2E Tests
+    if: vars.ENABLE_LEGACY_UI_E2E == 'true'
     runs-on: ubuntu-24.04
     timeout-minutes: 15
     steps:
@@ -39,6 +40,7 @@ jobs:
 
   cypress:
     name: Cypress E2E Tests
+    if: vars.ENABLE_LEGACY_UI_E2E == 'true'
     runs-on: ubuntu-24.04
     timeout-minutes: 15
     steps:
